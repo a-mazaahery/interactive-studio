@@ -9,7 +9,7 @@ Create, customize, bundle, and host interactive bilingual (**English / فارس�
 ---
 
 <a id="english-guide"></a>
-## Part 1: English Architecture & Step-by-Step Guide
+## Architecture & Step-by-Step Guide
 
 ### How It Works (System Architecture)
 Interactive Lesson Studio separates **curriculum data** from the **interactive classroom engine**, making lessons portable across browsers, GitHub Pages, Cloudflare Workers, and local offline folders:
@@ -138,7 +138,7 @@ npm run build:fast
 ---
 
 <a id="persian-guide"></a>
-## بخش دوم: راهنمای جامع فارسی و آموزش گام‌به‌گام (Persian Guide)
+## راهنمای جامع فارسی و آموزش گام‌به‌گام
 
 ### این سیستم چگونه کار می‌کند؟ (معماری کلی)
 پروژه **Interactive Lesson Studio** داده‌های آموزشی هر درس را از موتور نمایشگر جدا می‌کند تا بدون نیاز به سرور یا اینترنت دائمی، روی **مرورگر، GitHub Pages، Cloudflare Workers** و کامپیوتر شخصی اجرا شود:
