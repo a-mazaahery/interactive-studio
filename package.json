@@ -1,0 +1,16 @@
+{
+  "name": "interactive-lesson-studio-client",
+  "version": "2.2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "description": "GitHub-ready offline interactive lesson builder (WIP), PDF page-cutter AI generator, multi-unit bundler, audio embedder, and bilingual classroom compiler.",
+  "scripts": {
+    "client": "node studio-client.mjs",
+    "build": "node build.js",
+    "build:fast": "node build.js --no-tts",
+    "build:embed": "node build.js --embed"
+  }
+}

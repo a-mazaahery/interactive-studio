@@ -1,0 +1,494 @@
+{
+  "id": "p2_u1_example",
+  "badge": "P2 U1",
+  "shortTitle": "Unit 1: Daily Routines",
+  "pageTitle": "Interactive Lesson Studio — Unit 1: Daily Routines",
+  "introSpeech": "Welcome to Unit One, Daily Routines and Telling Time.",
+  "tracks": [
+    {
+      "id": "track1.mp3",
+      "num": 1,
+      "label": "Track 1 - Conversation",
+      "script": [
+        {
+          "role": "A",
+          "text": "What time do you usually get up on weekdays?"
+        },
+        {
+          "role": "B",
+          "text": "I usually get up at six thirty in the morning."
+        },
+        {
+          "role": "A",
+          "text": "Do you eat breakfast before school?"
+        },
+        {
+          "role": "B",
+          "text": "Yes, I always have tea and bread with cheese at seven."
+        }
+      ]
+    },
+    {
+      "id": "track2.mp3",
+      "num": 2,
+      "label": "Track 2 - Listening Activity",
+      "script": [
+        {
+          "role": "A",
+          "text": "Hi Sara, what time do you go to the library?"
+        },
+        {
+          "role": "B",
+          "text": "I go to the library at four thirty in the afternoon."
+        }
+      ]
+    }
+  ],
+  "tgNotes": [
+    {
+      "title": "Warm-up (Teacher Guide)",
+      "slideIndex": 0,
+      "html": "Ask students what time they woke up today before revealing the overview cards."
+    },
+    {
+      "title": "Pair-Work Dialogue Tip",
+      "slideIndex": 2,
+      "html": "Play Track 1 once with books closed, then mute Role B for whole-class choral practice."
+    }
+  ],
+  "slides": [
+    {
+      "type": "overview",
+      "kicker": "Lesson Overview",
+      "title": "Daily Routines & Telling Time",
+      "subtitle": "Core communicative functions, vocabulary, and grammar targets for this unit.",
+      "subtitleFa": "اهداف ارتباطی، واژگان و نکات گرامری این درس",
+      "refs": [
+        "Student Book pp. 12–19"
+      ],
+      "cards": [
+        {
+          "icon": "⏰",
+          "ref": "p. 12",
+          "title": "Asking the Time",
+          "desc": "Ask and answer about daily schedules.",
+          "example": "What time do you get up?",
+          "answer": "I get up at 6:30 a.m.",
+          "fa": "ساعت شش و نیم صبح بیدار می‌شوم."
+        },
+        {
+          "icon": "📚",
+          "ref": "p. 14",
+          "title": "Daily Habits",
+          "desc": "Describe regular weekday routines.",
+          "example": "She studies English every day.",
+          "answer": "Notice third-person -s/-es.",
+          "fa": "او هر روز انگلیسی مطالعه می‌کند."
+        }
+      ],
+      "quickAudio": [
+        {
+          "label": "🔊 Six thirty",
+          "speech": "Six thirty"
+        },
+        {
+          "label": "🔊 Quarter past eight",
+          "speech": "Quarter past eight"
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "kicker": "Vocabulary Deck",
+      "title": "Essential Routine Verbs",
+      "subtitle": "Flip each card to hear pronunciation and see the Persian meaning.",
+      "subtitleFa": "روی هر کارت ضربه بزنید تا تلفظ و معنی فارسی را ببینید.",
+      "categories": [
+        {
+          "id": "all",
+          "label": "All"
+        },
+        {
+          "id": "morning",
+          "label": "Morning"
+        },
+        {
+          "id": "study",
+          "label": "Study & Evening"
+        }
+      ],
+      "items": [
+        {
+          "icon": "🌅",
+          "cat": "morning",
+          "tag": "Verb",
+          "en": "get up",
+          "fa": "بیدار شدن",
+          "ex": "I get up at six o'clock."
+        },
+        {
+          "icon": "🥐",
+          "cat": "morning",
+          "tag": "Verb",
+          "en": "have breakfast",
+          "fa": "صبحانه خوردن",
+          "ex": "We have breakfast at seven."
+        },
+        {
+          "icon": "📖",
+          "cat": "study",
+          "tag": "Verb",
+          "en": "do homework",
+          "fa": "انجام دادن تکالیف",
+          "ex": "She does her homework at four."
+        }
+      ]
+    },
+    {
+      "type": "conversation",
+      "kicker": "Conversation",
+      "title": "Morning Schedule",
+      "subtitle": "Listen to the dialogue and practice each role.",
+      "subtitleFa": "به مکالمه گوش دهید و نقش‌ها را تمرین کنید.",
+      "trackId": "track1.mp3",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Ali (A)"
+        },
+        {
+          "id": "B",
+          "label": "Reza (B)"
+        }
+      ],
+      "lines": [
+        {
+          "spk": "A",
+          "role": "A",
+          "who": "Ali",
+          "en": "What time do you usually get up on weekdays?",
+          "fa": "روزهای هفته معمولاً چه ساعتی بیدار می‌شوی؟"
+        },
+        {
+          "spk": "B",
+          "role": "B",
+          "who": "Reza",
+          "en": "I usually get up at six thirty in the morning.",
+          "fa": "من معمولاً ساعت شش و نیم صبح بیدار می‌شوم."
+        },
+        {
+          "spk": "A",
+          "role": "A",
+          "who": "Ali",
+          "en": "Do you eat breakfast before school?",
+          "fa": "آیا قبل از مدرسه صبحانه می‌خوری؟"
+        },
+        {
+          "spk": "B",
+          "role": "B",
+          "who": "Reza",
+          "en": "Yes, I always have tea and bread with cheese at seven.",
+          "fa": "بله، همیشه ساعت هفت چای و نان و پنیر می‌خورم."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "kicker": "Pattern Practice",
+      "title": "Schedules & Prepositions",
+      "subtitle": "Drill key questions and build sample sentences.",
+      "drills": [
+        {
+          "tag": "3rd Person",
+          "q": "When does English class start?",
+          "a": "It starts at eight fifteen.",
+          "fa": "کلاس انگلیسی ساعت هشت و ربع شروع می‌شود."
+        }
+      ],
+      "builder": {
+        "title": "Interactive Sentence Builder",
+        "opt1": [
+          "get up",
+          "have lunch",
+          "do homework"
+        ],
+        "opt2": [
+          "6:30 a.m.",
+          "1:00 p.m.",
+          "4:30 p.m."
+        ],
+        "qTemplate": "What time do you {1}?",
+        "aTemplate": "I usually {1} at {2}."
+      },
+      "quickQuiz": {
+        "title": "Prepositions (at / on / in)",
+        "items": [
+          {
+            "pre": "I wake up",
+            "post": "6:30 a.m.",
+            "opts": [
+              "at",
+              "on",
+              "in"
+            ],
+            "ans": "at",
+            "explain": "Use \"at\" for exact clock times."
+          },
+          {
+            "pre": "We visit family",
+            "post": "Fridays.",
+            "opts": [
+              "at",
+              "on",
+              "in"
+            ],
+            "ans": "on",
+            "explain": "Use \"on\" before days of the week."
+          }
+        ]
+      }
+    },
+    {
+      "type": "grammar",
+      "kicker": "Grammar Focus",
+      "title": "Simple Present Patterns",
+      "forms": [
+        {
+          "label": "Affirmative (+)",
+          "ruleHTML": "Add <strong>-s / -es</strong> to the verb for <strong>he / she / it</strong>.",
+          "ruleFa": "برای سوم شخص مفرد به انتهای فعل s یا es اضافه می‌شود.",
+          "examples": [
+            {
+              "html": "She <strong>goes</strong> to school by bus.",
+              "text": "She goes to school by bus.",
+              "fa": "او با اتوبوس به مدرسه می‌رود."
+            }
+          ]
+        },
+        {
+          "label": "Questions (?)",
+          "ruleHTML": "Use <strong>Do / Does + subject + base verb?</strong>",
+          "ruleFa": "در جملات پرسشی حال ساده از Do یا Does در ابتدای سؤال استفاده می‌کنیم.",
+          "examples": [
+            {
+              "html": "<strong>What time do</strong> you eat dinner?",
+              "text": "What time do you eat dinner?",
+              "fa": "چه ساعتی شام می‌خوری؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "kicker": "Listening Lab",
+      "title": "Listen and Complete",
+      "trackId": "track2.mp3",
+      "columns": [
+        "Student",
+        "When",
+        "Activity"
+      ],
+      "rows": [
+        {
+          "speaker": "1. Sara",
+          "color": "var(--accent-sky)",
+          "col1Opts": [
+            "4:30 p.m.",
+            "7:00 a.m.",
+            "9:00 a.m."
+          ],
+          "col1Ans": "4:30 p.m.",
+          "col1Alts": [
+            "4:30",
+            "four thirty"
+          ],
+          "col2Opts": [
+            "go to the library",
+            "play football",
+            "eat breakfast"
+          ],
+          "col2Ans": "go to the library",
+          "col2Alts": [
+            "library"
+          ]
+        }
+      ],
+      "scripts": [
+        {
+          "title": "Conversation 1 (Sara)",
+          "linesHTML": [
+            "<strong>A:</strong> Hi Sara, what time do you go to the library?",
+            "<strong>B:</strong> I go to the library at 4:30 p.m."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "workbook",
+      "kicker": "Workbook",
+      "title": "Workbook Exercises",
+      "refs": [
+        "Workbook pp. 8–10"
+      ],
+      "tabs": [
+        {
+          "type": "phrases",
+          "label": "Part A",
+          "title": "Choose the Correct Verb",
+          "items": [
+            {
+              "q": "_____ breakfast at 7:00",
+              "opts": [
+                "have",
+                "do",
+                "watch"
+              ],
+              "ans": "have",
+              "explain": "Use \"have breakfast\"."
+            },
+            {
+              "q": "_____ homework in the afternoon",
+              "opts": [
+                "do",
+                "go",
+                "sleep"
+              ],
+              "ans": "do",
+              "explain": "Use \"do homework\"."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "unscramble",
+      "kicker": "Sentence Builder",
+      "title": "Unscramble the Sentences",
+      "items": [
+        {
+          "sentence": "I usually get up at six thirty.",
+          "fa": "من معمولاً ساعت شش و نیم بیدار می‌شوم."
+        }
+      ]
+    },
+    {
+      "type": "matching",
+      "kicker": "Pair Match",
+      "title": "Match Expressions & Meanings",
+      "leftTitle": "English",
+      "rightTitle": "معنی فارسی",
+      "pairs": [
+        {
+          "left": "What time is it?",
+          "right": "ساعت چند است؟"
+        },
+        {
+          "left": "Quarter past nine",
+          "right": "نه و ربع"
+        },
+        {
+          "left": "On weekdays",
+          "right": "در روزهای هفته"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "kicker": "Reading Comprehension",
+      "title": "A Day in Nima's Life",
+      "passageTitle": "Nima's Weekday",
+      "sentences": [
+        {
+          "text": "Nima is an eighth-grade student in Shiraz."
+        },
+        {
+          "text": "He always wakes up early at 6:15 and eats breakfast with his family."
+        }
+      ],
+      "glossary": [
+        {
+          "word": "early",
+          "fa": "زود",
+          "def": "Before the usual time."
+        }
+      ],
+      "questions": [
+        {
+          "q": "1. What time does Nima wake up?",
+          "opts": [
+            "6:15",
+            "7:30",
+            "8:00"
+          ],
+          "ans": "6:15",
+          "proofIdx": 1
+        }
+      ]
+    },
+    {
+      "type": "assessment",
+      "kicker": "Review & Mastery",
+      "title": "Unit Self-Check Quiz",
+      "quizTitle": "Final Self-Check",
+      "quiz": [
+        {
+          "q": "1. My sister _____ up at 6:45 every morning.",
+          "opts": [
+            "gets",
+            "get",
+            "getting"
+          ],
+          "ans": "gets",
+          "explain": "Third-person singular takes -s."
+        },
+        {
+          "q": "2. They do not go to school _____ Fridays.",
+          "opts": [
+            "on",
+            "at",
+            "in"
+          ],
+          "ans": "on",
+          "explain": "Use \"on\" with days of the week."
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "q": "My sister _____ up at 6:45 every morning.",
+        "opts": [
+          "gets",
+          "get",
+          "getting"
+        ],
+        "ans": "gets",
+        "explain": "Third-person singular takes -s.",
+        "points": 2
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "q": "_____ time does the bus arrive?",
+        "opts": [
+          "What",
+          "Who",
+          "Where"
+        ],
+        "ans": "What",
+        "explain": "Use \"What time\" for clock times.",
+        "points": 2
+      },
+      {
+        "id": "q3",
+        "type": "text",
+        "q": "Write two sentences about your daily morning routine.",
+        "points": 4
+      }
+    ]
+  }
+}

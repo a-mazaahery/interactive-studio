@@ -1,0 +1,24 @@
+# Dependencies & build artifacts
+node_modules/
+dist/
+out/
+
+# Local secrets & saved API profiles (never commit API keys!)
+.env
+.env.local
+.env.*.local
+.interactive-studio-client.json
+.prospect-client.json
+.build-cli.cfg
+
+# Local TTS models, Python venv & audio caches
+.venv/
+models/
+.tts-cache/
+*.onnx
+*.bin
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.log
